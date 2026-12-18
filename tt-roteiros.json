@@ -1,6 +1,6 @@
 {
-  "versao": "0.6.0",
-  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-roteiros/main/versoes/tt-roteiros-0.6.0.zip",
-  "notas": "Conteúdo Turístico independente do Configurador (a licença continua).\n\n- Atualização automática própria: o aviso de versão nova chega pelo Painel › Atualizações sem depender de publicar\n  no Cliente Ideal. Continua exigindo a licença ativa.\n- Menu próprio \"Conteúdo Turístico\": Roteiros, Destinos, Cotações, Integrações, Configuração, Licença e Diagnóstico.\n  Roteiros e Destinos saem do menu do Configurador.\n- Campo \"ID da empresa no Cliente Ideal\" em Conteúdo Turístico › Configuração › Cotação. Vazio, usa o ID do\n  Configurador. A cotação vai para o CRM mesmo sem o Configurador instalado.\n- Diagnóstico mostra a licença, a última versão publicada e tem o botão \"Verificar atualização agora\".",
-  "data": "2026-12-18T17:59:54Z"
+  "versao": "0.7.0",
+  "zip": "https://raw.githubusercontent.com/TravelTecOficial/tt-roteiros/main/versoes/tt-roteiros-0.7.0.zip",
+  "notas": "Agentes nos roteiros (precisa do plugin Travel Tec - Agentes de Viagens; sem ele, nada muda).\n\n- Roteiro › caixa \"Agentes que oferecem este roteiro\": até 3 agentes.\n- Página do roteiro: cada agente num bloco compacto (logo, nome, nota do Google, frase, site e redes) com\n  \"Quero cotação deste agente\" e \"Ver perfil\". O visitante marca de 1 a 3 e pede a cotação (sem venda online).\n- Cada agente marcado recebe o pedido por e-mail e, se tiver \"Usar o Cliente Ideal\" ligado, o lead no CI dele.\n  A agência dona do site recebe tudo, como antes, com a linha \"Agentes escolhidos\".",
+  "data": "2026-12-18T23:26:40Z"
 }
